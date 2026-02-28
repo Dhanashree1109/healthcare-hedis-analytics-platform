@@ -1,0 +1,10 @@
+metric,value
+total_patients,5.0
+total_claims,7.0
+valid_claims,7.0
+invalid_claims,0.0
+invalid_service_date_rows,0.0
+invalid_icd10_rows,0.0
+invalid_cpt_rows,0.0
+total_paid_amount,700.0
+avg_paid_amount,100.0

@@ -1,0 +1,8 @@
+claim_id,patient_id,service_date,icd10,cpt,paid_amount,icd10_valid,cpt_valid,service_date_valid,code_valid
+c101,p1,2025-05-01,E11.9,83036,120,True,True,True,True
+c102,p1,2025-10-02,I10,99213,85,True,True,True,True
+c103,p2,2025-12-01,E78.5,80061,60,True,True,True,True
+c104,p2,2025-01-03,E11.9,93000,140,True,True,True,True
+c105,p3,2025-02-14,J45.909,99214,95,True,True,True,True
+c106,p4,2025-01-20,F32.9,99213,80,True,True,True,True
+c107,p5,2025-03-15,E11.9,83036,120,True,True,True,True

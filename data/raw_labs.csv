@@ -1,0 +1,5 @@
+lab_id,patient_id,lab_date,lab_name,result_value
+l201,p1,06-01-2025,HbA1c,7.2
+l202,p2,13-01-2025,LDL,130
+l203,p3,15-02-2025,Spirometry,1
+l204,p5,16-03-2025,HbA1c,8.5
